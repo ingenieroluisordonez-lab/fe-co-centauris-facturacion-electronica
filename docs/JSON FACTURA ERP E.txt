@@ -1,0 +1,84 @@
+{
+	"documento": {
+		"detalle": [
+            {
+				"cantidad": 1,
+				"codimp": "1101",
+				"factor": 1,
+				"idbodega": "1",
+				"idproducto": "1",
+				"idunidad": "Und",
+				"iva": 19000,
+				"neto": 100000,
+				"operacion": "SA",
+				"porciva": 19,
+				"pos": 1,
+				"precio": 100000,
+				"subtotal": 81000
+			}
+		],
+		"encabezado": {
+            "emitirdocfe": true,
+            "generarpdf": true,
+            "emisor": 830106032,
+			"anulado": "N",
+			"comentarios": "Comentarios pruebas bitwan",
+			"fecha": "2022-07-18",
+			"idsuc": 1,
+			"iva": 19000,
+			"nit": 1088322344,
+			"numero": 102017,
+			"prefijo": "FEB",
+			"subtotal": 81000,
+			"sucursal": 0,
+			"total": 100000,
+			"usuario": "ERP",
+			"totalDet": 1,
+			"totalImp": 1,
+			"totalPag": 1
+		},
+		"impuesto": [{
+				"base_calculo": 81000,
+				"codimp": "1101",
+				"liquida": "S",
+				"valor": 19000
+			}
+		],
+		"pago": [{
+				"idformapago": 1,
+				"fvence": "2022-07-20",
+				"valor": 100000,
+				"plazo": 1,
+				"ref_doc": "FEB"
+			}
+		],
+        "sucursal": {
+			"ciudad": "BOGOTA",
+			"departamento": "Bogota D.C",
+			"direccion1": "CR 27A 65 55",
+			"dpto": "11",
+			"email": "",
+			"idsuc": 0,
+			"movil": "3202100000",
+			"mun": "001",			
+			"razonsocial": "DIEGO FERNANDO VIDAL AGREDO",
+			"telefono1": "20000001"
+		},
+        "tercero": {
+			"apl2": "AGREDO",
+			"apli1": "VIDAL",
+			"cliente_credito": "S",
+			"escliente": "S",
+			"fechacreacion": "2022-11-25T08:30:15.002Z",
+			"frevision": "2022-11-25T08:30:15.002Z",
+			"identificacion": 1088322344,
+			"idtipoempresa": 4,
+			"nit": 1088322344,
+			"nom1": "DIEGO",
+			"nom2": "FERNANDO",
+			"razonsocial": "DIEGO FERNANDO VIDAL AGREDO",
+			"tdoc": 13,
+			"tipopersona": "N"
+		}
+	}
+}

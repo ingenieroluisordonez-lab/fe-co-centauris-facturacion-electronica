@@ -1,0 +1,13 @@
+Buenos días a  todos,
+ 
+
+Adjunto la documentación técnica correspondiente
+ 
+
+Se usara la misma estructura del json de factura donde los prefijos de documento soporte y nota de ajuste estarán previamente registrados en sigma.
+A tener presente:
+Se pide código postal, si no se informa se colocara el valor 000000
+En el detalle del documento debe ir la fecha de entrega o prestación del servicio o bien. Igualmente el código de transmisión o generación 1 ó 2
+La fecha que controla la DIAN es máximo 6 días antes para informar de operaciones
+En estos momentos la dian no ha dado de alta un ambiente de pruebas, solo se ha podido transmitir documentos validos en producción, se espera que más adelante lo habiliten
+El endpoint a usar es /docds y se puede consultar el estado con el mismo /estadofe y enviar pdf por /pdffe

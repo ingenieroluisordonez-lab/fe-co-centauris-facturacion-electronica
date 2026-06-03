@@ -1,0 +1,201 @@
+{
+    "nomina": {
+        "encabezado": {
+            "emisor": 10203040,
+            "generarpdf": false,
+            "prefijo": "NOM",
+            "numero": 1,
+            "consecutivo": 1001,
+            "fechaingreso": "2020-09-01",
+            "fecharetiro": "",
+            "fechainicio": "2021-05-01",
+            "fechafinal": "2021-05-31",
+            "tiempolaborado": 270,
+            "fechaliquidacion": "2021-05-30",
+            "idempleado": "EPM1",
+            "dpto": "11",
+            "departamento": "BOGOTA",
+            "mun": "001",
+            "ciudad": "BOGOTA D.C.",
+			"direccion1": "Calle 200 N 23 - 50",
+            "tiponomina": 1,
+            "periodonomina": 4,
+            "tipocotizante": "01",
+            "subtipotrabajador": "00",
+            "altoriesgopension": 0,
+            "tdoc": 13,
+            "identificacion": 1026255770,
+            "nit": 1026255770,
+            "apli1": "MORALES",
+            "apl2": "ROJAS",
+            "nom1": "LUZ",
+            "nom2": "PATRICIA",
+            "emailfe": "luzp@correo.com",
+            "telefono1": "5712100130",
+            "movil": "3125963600",
+            "salariointegral": "N",
+            "tipocontrato": 2,
+            "sueldo": 1000000.00,
+            "forma": 1,
+            "metodo": "10",
+            "banco": "NEQUI",
+            "tipocuenta": "Ahorros",
+            "numerocuenta": "3124560000",
+            "ref_doc": "NOM",
+            "ref_num": 999,
+            "ref_cune": "99xxxx",
+            "ref_fecha": "2021-05-31"
+        },
+        "fechaspago": [{
+                "fechapago": "2021-05-15"
+            }, {
+                "fechapago": "2021-05-31"
+            }
+        ],
+        "devengado": {
+            "dias": 30,
+            "sueldo": 1000000.00,
+            "auxiliotransporte": 106454.00,
+            "viaticos": 0,
+            "viaticosns": 0,
+            "horasextras": [{
+                    "tipo": 1,
+                    "cantidad": 5.00,
+                    "porcentaje": 25,
+                    "valor": 26042.00,
+                    "inicia": "2021-05-10T17:00:00",
+                    "finaliza": "2021-05-10T21:00:00"
+                }, {
+                    "tipo": 2,
+                    "cantidad": 1.00,
+                    "porcentaje": 75,
+                    "valor": 7292.00,
+                    "inicia": "2021-05-11T20:00:00",
+                    "finaliza": "2021-05-1T21:00:00"
+                }
+            ],
+            "vacaciones": [{
+                    "tipo": "",
+                    "inicio": "",
+                    "final": "",
+                    "dias": 0,
+                    "valor": 0.00
+                }
+            ],
+            "diasprima": 0,
+            "valorprima": 0.00,
+            "valorprimans": 0.00,
+            "valorcesantias": 0.00,
+            "porcintcesantias": 0.00,
+            "valorinteresescesantias": 0.00,
+            "incapacidad": [{
+                    "inicio": "",
+                    "final": "",
+                    "dias": 0,
+                    "tipo": 1,
+                    "valor": 0.00
+                }
+            ],
+            "licencia": [{
+                    "tipo": 1,
+                    "inicio": "",
+                    "final": "",
+                    "dias": 0,
+                    "valor": 0.00
+                }
+            ],
+            "bonificacion": [{
+                    "bonificacion": 0.00,
+                    "bonificacionns": 0.00
+                }
+            ],
+            "auxilio": [{
+                    "auxilio": 0.00,
+                    "auxilions": 0.00
+                }
+            ],
+            "huelgalegal": [{
+                    "inicio": "",
+                    "final": "",
+                    "dias": 0
+                }
+            ],
+            "otroconcepto": [{
+                    "denominacion": "",
+                    "concepto": 0.00,
+                    "conceptons": 0.00
+                }
+            ],
+            "compensacion": [{
+                    "compensaciono": 0.00,
+                    "compensacione": 0.00
+                }
+            ],
+            "bonoepctv": [{
+                    "pago": 0.00,
+                    "pagons": 0.00,
+                    "alimentacion": 0.00,
+                    "alimentacionns": 0.00
+                }
+            ],
+            "otros": [{
+                    "concepto": "",
+                    "valor": 0.00
+                }
+            ],
+            "dotacion": 0.00,
+            "apoyosostenimiento": 0.00,
+            "teletrabajo": 0.00,
+            "bonificacionretiro": 0.00,
+            "indemnizacion": 0.00
+        },
+        "deduccion": {
+            "salud": {
+                "porcentaje": 0.00,
+                "ibc": 0.00,
+                "valor": 0.00
+            },
+            "pension": {
+                "porcentaje": 0.00,
+                "ibc": 0.00,
+                "valor": 0.00
+            },
+            "fondosp": {
+                "porcentaje": 0.00,
+                "valor": 0.00,
+                "porcentajesub": 0.00,
+                "valorsub": 0.00
+            },
+            "sindicato": [{
+                    "porcentaje": 0.00,
+                    "valor": 0.00
+                }
+            ],
+            "sancion": [{
+                    "sancionpublica": 0.00,
+                    "sancionprivada": 0.00
+                }
+            ],
+            "libranza": [{
+                    "denominacion": "",
+                    "valor": 0.00
+                }
+            ],
+            "otros": [{
+                    "concepto": "",
+                    "valor": 0.00
+                }
+            ],
+            "pensionvoluntaria": 0.00,
+            "retencionfuente": 0.00,
+            "ica": 0.00,
+            "afc": 0.00,
+            "cooperativa": 0.00,
+            "embargofiscal": 0.00,
+            "plancomplementario": 0.00,
+            "educacion": 0.00,
+            "reintegro": 0.00,
+            "deuda": 0.00
+        }
+    }
+}

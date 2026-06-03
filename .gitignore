@@ -1,0 +1,6 @@
+.env
+*.log
+json_sent/
+logo/
+migracion/
+/vendor/
